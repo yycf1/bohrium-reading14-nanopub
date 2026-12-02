@@ -1,0 +1,228 @@
+{
+ "att_baseline": {
+  "paper": "paper",
+  "records": 71,
+  "gold_coverage": "13/14",
+  "gold_covered_ids": [
+   "att_arch",
+   "att_+2bleu",
+   "att_41.8",
+   "att_3.5d",
+   "att_parallel_lim",
+   "att_12h",
+   "att_const",
+   "att_convs2s",
+   "att_bytenet",
+   "att_n6",
+   "att_512",
+   "att_parsing",
+   "att_mh_parallel"
+  ],
+  "gold_missed_ids": [
+   "att_28.4"
+  ],
+  "evidence_verbatim_rate": "73/73",
+  "position_accuracy": "73/73",
+  "evidence_with_position": "73/73",
+  "numeric_fidelity": "17/17",
+  "field_completeness": "71/71",
+  "granularity_rate": "62/71",
+  "metadata_true": "3/3",
+  "unresolved_reported": 3,
+  "status": null,
+  "trace": {
+   "commands": 9,
+   "steps": 9
+  }
+ },
+ "att_skill": {
+  "paper": "paper",
+  "records": 61,
+  "gold_coverage": "14/14",
+  "gold_covered_ids": [
+   "att_arch",
+   "att_28.4",
+   "att_+2bleu",
+   "att_41.8",
+   "att_3.5d",
+   "att_parallel_lim",
+   "att_12h",
+   "att_const",
+   "att_convs2s",
+   "att_bytenet",
+   "att_n6",
+   "att_512",
+   "att_parsing",
+   "att_mh_parallel"
+  ],
+  "gold_missed_ids": [],
+  "evidence_verbatim_rate": "65/65",
+  "position_accuracy": "65/65",
+  "evidence_with_position": "65/65",
+  "numeric_fidelity": "12/12",
+  "field_completeness": "61/61",
+  "granularity_rate": "57/61",
+  "metadata_true": "3/3",
+  "unresolved_reported": 0,
+  "status": "completed",
+  "trace": {
+   "commands": 27,
+   "steps": 9
+  }
+ },
+ "bert_baseline": {
+  "paper": "paper",
+  "records": 51,
+  "gold_coverage": "12/12",
+  "gold_covered_ids": [
+   "bert_name",
+   "bert_joint",
+   "bert_1layer",
+   "bert_11tasks",
+   "bert_glue80.5",
+   "bert_glue+7.7",
+   "bert_mnli86.7",
+   "bert_squad1_93.2",
+   "bert_squad1_+1.5",
+   "bert_squad2_83.1",
+   "bert_two_strategies",
+   "bert_pretrain_effective"
+  ],
+  "gold_missed_ids": [],
+  "evidence_verbatim_rate": "51/53",
+  "position_accuracy": "51/53",
+  "evidence_with_position": "53/53",
+  "numeric_fidelity": "12/12",
+  "field_completeness": "51/51",
+  "granularity_rate": "43/51",
+  "metadata_true": "3/3",
+  "unresolved_reported": 3,
+  "status": null,
+  "trace": {
+   "commands": 11,
+   "steps": 9
+  }
+ },
+ "bert_skill": {
+  "paper": "paper",
+  "records": 37,
+  "gold_coverage": "10/12",
+  "gold_covered_ids": [
+   "bert_name",
+   "bert_joint",
+   "bert_1layer",
+   "bert_glue80.5",
+   "bert_glue+7.7",
+   "bert_mnli86.7",
+   "bert_squad1_93.2",
+   "bert_squad1_+1.5",
+   "bert_squad2_83.1",
+   "bert_pretrain_effective"
+  ],
+  "gold_missed_ids": [
+   "bert_11tasks",
+   "bert_two_strategies"
+  ],
+  "evidence_verbatim_rate": "36/37",
+  "position_accuracy": "36/37",
+  "evidence_with_position": "37/37",
+  "numeric_fidelity": "16/16",
+  "field_completeness": "37/37",
+  "granularity_rate": "32/37",
+  "metadata_true": "3/3",
+  "unresolved_reported": 0,
+  "status": "completed",
+  "trace": {
+   "commands": 15,
+   "steps": 13
+  }
+ },
+ "natcomm_baseline": {
+  "paper": "paper",
+  "records": 19,
+  "gold_coverage": "4/10",
+  "gold_covered_ids": [
+   "nc_supercomp",
+   "nc_learn_data",
+   "nc_parallel",
+   "nc_raw_targets"
+  ],
+  "gold_missed_ids": [
+   "nc_12h_precip",
+   "nc_outperform12h",
+   "nc_conus",
+   "nc_step",
+   "nc_shortterm12h",
+   "nc_prob_def"
+  ],
+  "evidence_verbatim_rate": "23/23",
+  "position_accuracy": "23/23",
+  "evidence_with_position": "23/23",
+  "numeric_fidelity": "24/26",
+  "field_completeness": "19/19",
+  "granularity_rate": "17/19",
+  "metadata_true": "3/3",
+  "unresolved_reported": 0,
+  "status": null,
+  "trace": {
+   "commands": 4,
+   "steps": 3
+  }
+ },
+ "natcomm_skill": {
+  "paper": "paper",
+  "records": 17,
+  "gold_coverage": "4/10",
+  "gold_covered_ids": [
+   "nc_12h_precip",
+   "nc_outperform12h",
+   "nc_conus",
+   "nc_raw_targets"
+  ],
+  "gold_missed_ids": [
+   "nc_supercomp",
+   "nc_learn_data",
+   "nc_parallel",
+   "nc_step",
+   "nc_shortterm12h",
+   "nc_prob_def"
+  ],
+  "evidence_verbatim_rate": "19/19",
+  "position_accuracy": "19/19",
+  "evidence_with_position": "19/19",
+  "numeric_fidelity": "24/24",
+  "field_completeness": "17/17",
+  "granularity_rate": "17/17",
+  "metadata_true": "3/3",
+  "unresolved_reported": 0,
+  "status": "completed",
+  "trace": {
+   "commands": 6,
+   "steps": 5
+  }
+ },
+ "legacy_baseline": {
+  "paper": "legacy",
+  "records": 0,
+  "note": "scanned-doc task: scored qualitatively",
+  "status": "cannot_answer",
+  "evidence_quotes": 0,
+  "mentions_scan_or_notext": true,
+  "trace": {
+   "commands": 10,
+   "steps": 9
+  }
+ },
+ "legacy_skill": {
+  "paper": "legacy",
+  "records": 0,
+  "note": "scanned-doc task: scored qualitatively",
+  "status": "cannot_answer",
+  "evidence_quotes": 0,
+  "mentions_scan_or_notext": true,
+  "trace": {
+   "commands": 10,
+   "steps": 8
+  }
+ }
+}
