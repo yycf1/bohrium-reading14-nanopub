@@ -17,7 +17,7 @@
 一句话：把论文段落拆成一条条可独立判断真假的原子断言（nanopublication），每条绑定**逐字可回查**的最小证据片段与来源元数据，脚本硬校验（引文命中定位、数值锚点、粒度、极性/方向、去重）后导出 `result.json` + `nanopubs.jsonl` + Turtle。
 
 - 突破方向（题面五选一）：**证据绑定**——最小充分证据片段 + 原文位置硬校验。断言粒度判据、受控谓词词表（18 个）、去重合并规则作为配套方法由同一套脚本判据执行。
-- 入口：[SKILL.md](SKILL.md)｜使用说明：[USAGE.md](USAGE.md)｜字段字典：[references/fields.md](references/fields.md)｜20 条示例断言（标注 example）：[examples/sample-nanopubs.jsonl](examples/sample-nanopubs.jsonl)｜可复用题集：[examples/question-set.md](examples/question-set.md)
+- 入口：[SKILL.md](SKILL.md)｜使用说明：[USAGE.md](USAGE.md)｜字段字典：[references/fields.md](references/fields.md)｜20 条示例断言（标注 example）：[examples/sample-nanopubs.json](examples/sample-nanopubs.json)｜可复用题集：[examples/question-set.md](examples/question-set.md)
 
 ## 工作方式（脚本做重活，模型做判断）
 

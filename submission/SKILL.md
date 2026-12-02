@@ -75,7 +75,7 @@ W=/app/work/np
 | 断言与证据冲突 | 数值不在引文 / 方向、极性翻转 | status 强制 `conflict`，断言与引文都保留，写人工裁决入口 |
 | 字段缺失 | commit 逐字段检查 | 缺失字段标 `field_missing` 进 issues；元数据找不到如实 `null`+notes，不补造 |
 
-完整字段字典见 `references/fields.md`，20 条真实示例断言见 `examples/sample-nanopubs.jsonl`（标注 `example: true`），可复用题集见 `examples/question-set.md`。
+完整字段字典见 `references/fields.md`，20 条真实示例断言见 `examples/sample-nanopubs.json`（标注 `example: true`），可复用题集见 `examples/question-set.md`。
 
 ## 5. 预算与自查
 

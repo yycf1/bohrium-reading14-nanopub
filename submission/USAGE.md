@@ -42,7 +42,7 @@ commit/verify 对每条记录硬校验：引文逐字命中所声称的段落（
 
 ## 5. 自查与最小示例
 
-- 最小输入/调用/示意输出：`examples/sample-nanopubs.jsonl`（20 条，标注 `example: true`，来自公开论文 arXiv:1706.03762；是示意输出，不是正式案例结果）+ 配套任务模板 `examples/question-set.md`。
+- 最小输入/调用/示意输出：`examples/sample-nanopubs.json`（20 条，标注 `example: true`，来自公开论文 arXiv:1706.03762；是示意输出，不是正式案例结果）+ 配套任务模板 `examples/question-set.md`。
 - 自查清单：① verify exit 0；② `evidence_verbatim_rate` 分母覆盖全部记录；③ 抽 3 条按 page+seg_id+char_span 回原文复现引文；④ 元数据字段与论文首页人工比对；⑤ `unresolved_claims`/`conflict` 条目都有原因。
 
 ## 6. 适用范围、限制与维护
